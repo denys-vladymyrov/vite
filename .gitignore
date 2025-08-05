@@ -1,0 +1,38 @@
+# --- IDE and Editor configs ---
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# --- Node modules ---
+**/node_modules/
+
+# --- Build output ---
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+.storybook/
+
+# --- Environment files ---
+.env
+.env.local
+.env.*.local
+
+# --- Log files ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- Optional lock files ---
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
